@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* LIGHTBOX STYLES */
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.9);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .lightbox img {
+      max-width: 90%;
+      max-height: 80%;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(255,255,255,0.4);
+    }
+
+    .lightbox:target {
+      display: flex;
+    }
+
+    /* Gallery grid override */
+    .gallery img {
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="images/logo-image.png">
+    <span>Supreme Secondary Learner Government</span>
+  </div>
+</header>
+
+<nav>
+  <ul class="nav-menu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="officers.html" class="nav-link">Officers</a></li>
+    <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="content">
+
+<main>
+  <h2>Gallery</h2>
+
+ <div class="gallery">
+
+  <div class="gallery-item">
+    <a href="#img1">
+      <img src="images/leadership.jpg" alt="Leadership Training">
+    </a>
+    <p>
+      SSLG officers participated in a leadership training seminar where they developed teamwork, communication, and decision-making skills.
+    </p>
+  </div>
+
+  <div class="gallery-item">
+    <a href="#img2">
+      <img src="images/teachers-day.jpg" alt="Teachers Day">
+    </a>
+    <p>
+      Students celebrated Teachers’ Day by giving tributes, performances, and appreciation messages to honor their hardworking teachers.
+    </p>
+  </div>
+
+  <div class="gallery-item">
+    <a href="#img3">
+      <img src="images/christmas.jpg" alt="Christmas Day">
+    </a>
+    <p>
+      A joyful Christmas celebration filled with games, gift-giving, and performances that brought students and teachers together.
+    </p>
+  </div>
+
+ <div class="gallery-item">
+  <a href="#img4">
+    <img src="images/valentines.jpg" alt="Valentine's Day">
+  </a>
+  <p>
+    The Valentine’s Day celebration featured Mr. and Ms. Valentine, a fun photobooth, a confess wall for messages, and flower booths where students could buy and give flowers to their friends and loved ones.
+  </p>
+</div>
+
+ <div class="gallery-item">
+  <a href="#img5">
+    <img src="images/clubday.jpg" alt="Clubbing Day">
+  </a>
+  <p>
+    Students explored different school clubs during Clubbing Day, where they discovered their interests, joined organizations, and engaged in fun interactive activities.
+  </p>
+</div>
+
+</div>
+</div>
+
+</main>
+
+</div>
+
+<footer>
+  &copy; Created by: KRYSTAL GALE B. GAMALA
+</footer>
+
+</body>
+</html>
